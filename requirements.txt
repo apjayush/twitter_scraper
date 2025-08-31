@@ -1,0 +1,14 @@
+python-dotenv
+selenium
+beautifulsoup4
+lxml
+pandas
+numpy
+pyarrow
+scikit-learn
+gensim
+sentence-transformers
+matplotlib
+plotly
+fastparquet
+loguru
